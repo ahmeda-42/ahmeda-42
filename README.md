@@ -15,13 +15,7 @@ In people's hands, I launched Chrono, a full-stack social fitness app on the App
 
 ## 🛠️ Public Projects
 
-Some of my coolest work doesn't have public links, but you can read about it on my [portfolio website](https://ahmeda-42.github.io).
-
-### Hardware & Firmware
-- [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent
-- [BLE Vehicle](https://github.com/ahmeda-42/BLE-Vehicle): Bluetooth Low Energy vehicle with Arduino firmware and CAD
-- [CalSol Electrical Onboarding](https://github.com/CalSol/CalSol-Electrical-Onboarding): hardware labs for new CalSol members
-- [CalSol Firmware Training](https://github.com/CalSol/Fa26-CalSol-Firmware-Training): CAN and ESP32-S3 firmware lab in C
+Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalSol's HV/LV vehicle electronics, and an ACID-compliant relational database management system), but you can read about it on my [portfolio website](https://ahmeda-42.github.io).
 
 ### AI, Robotics & Software
 - [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store
@@ -30,6 +24,8 @@ Some of my coolest work doesn't have public links, but you can read about it on 
 - [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations
 - [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app
 
-### Earlier Work
-- [Tennis Team Website](https://github.com/ahmeda-42/Northgate-High-School-Boys-Tennis-Team-2023-Season-Website): Northgate High School, 2023 season
-- [Arcade](https://github.com/ahmeda-42/Arcade): my first personal CS project
+### Hardware & Firmware
+- [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent
+- [BLE Vehicle](https://github.com/ahmeda-42/BLE-Vehicle): Bluetooth Low Energy vehicle with Arduino firmware and CAD
+- [CalSol Electrical Onboarding](https://github.com/CalSol/CalSol-Electrical-Onboarding): hardware labs for new CalSol members
+- [CalSol Firmware Training](https://github.com/CalSol/Fa26-CalSol-Firmware-Training): CAN and ESP32-S3 firmware lab in C
