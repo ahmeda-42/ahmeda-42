@@ -18,18 +18,25 @@ In people's hands, I launched Chrono, a full-stack social fitness app on the App
 Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalSol's HV/LV vehicle electronics, and an ACID-compliant relational database management system), but you can read about it on my [portfolio website](https://ahmeda-42.github.io).
 
 ### AI, Robotics & Software
-[Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store
+- [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store
 
-&emsp; [![Chrono](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
+  [![Chrono](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
 
-[ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner
+- [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner
 
-&emsp; [![ML Spam Detector](https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/ML-Spam-Detector-API)
+  [![ExtendAble](https://img.shields.io/badge/ExtendAble-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/nathanqiuUCSB/ExtendAble)
 
 - [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds
+
+  [![Audio Classifier](https://img.shields.io/badge/Audio_Classifier-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier)
+
 - [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations
+
+  [![ML Spam Detector](https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/ML-Spam-Detector-API)
+
 - [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app
 
+  [![HydraTrack](https://img.shields.io/badge/HydraTrack-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/HydraTrack-App)
 ### AI, Robotics & Software
 - [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store<br>
   [![Chrono](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
