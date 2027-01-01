@@ -17,9 +17,13 @@ In people's hands, I launched Chrono, a full-stack social fitness app on the App
   <a href="https://www.linkedin.com/in/ahmedalhakem"><img vspace="10" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-black?style=for-the-badge"></a>
 
 ## 📫 Connect
-- Email: ahmedalhakem42@gmail.com
-- Portfolio Website: https://ahmeda-42.github.io
-- LinkedIn: https://www.linkedin.com/in/ahmedalhakem
+- **Email:** ahmedalhakem42@gmail.com
+- **Portfolio Website:** https://ahmeda-42.github.io
+- **LinkedIn:** https://www.linkedin.com/in/ahmedalhakem
+
+<a href="mailto:ahmedalhakem42@gmail.com"><img vspace="10" alt="Email" src="https://img.shields.io/badge/Email-Send_Message-black?style=for-the-badge"></a>
+<a href="https://ahmeda-42.github.io"><img vspace="10" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit_Site-black?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/ahmedalhakem"><img vspace="10" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-black?style=for-the-badge"></a>
 
 ## 🛠️ Public Projects
 
