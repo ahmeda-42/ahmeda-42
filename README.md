@@ -30,11 +30,16 @@ Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalS
 - [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations
 - [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app
 
+### AI, Robotics & Software
+- [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store<br>
+  [![Chrono on the App Store](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
+- [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner
+- [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds
+- [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations
+- [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app
+
 ### Hardware & Firmware
 - [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent
 - [BLE Vehicle](https://github.com/ahmeda-42/BLE-Vehicle): Bluetooth Low Energy vehicle with Arduino firmware and CAD
 - [CalSol Electrical Onboarding](https://github.com/CalSol/CalSol-Electrical-Onboarding): hardware labs for new CalSol members
 - [CalSol Firmware Training](https://github.com/CalSol/Fa26-CalSol-Firmware-Training): CAN and ESP32-S3 firmware lab in C
-
-
-[![ML Spam Detector](https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/ML-Spam-Detector-API)
