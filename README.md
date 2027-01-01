@@ -34,7 +34,7 @@ Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalS
   <a href="https://github.com/ahmeda-42/FrameGuard"><img vspace="10" alt="FrameGuard" src="https://img.shields.io/badge/FrameGuard-View_Repo-black?style=for-the-badge&logo=github"></a>
 - **BLE Vehicle**: Bluetooth Low Energy vehicle with Arduino firmware and CAD<br>
   <a href="https://github.com/ahmeda-42/BLE-Vehicle"><img vspace="10" alt="BLE Vehicle" src="https://img.shields.io/badge/BLE_Vehicle-View_Repo-black?style=for-the-badge&logo=github"></a>
-- **CalSol Electrical Onboarding**: hardware labs for new CalSol members (⭐ 35+ GitHub stars)<br>
+- **CalSol Electrical Onboarding**: hardware labs for new CalSol members<br>
   <a href="https://github.com/CalSol/CalSol-Electrical-Onboarding"><img vspace="10" alt="Electrical Onboarding" src="https://img.shields.io/badge/Electrical_Onboarding-View_Repo-black?style=for-the-badge&logo=github"></a>
-- **CalSol Firmware Training**: CAN and ESP32-S3 firmware lab in C (⭐ 35+ GitHub stars)<br>
+- **CalSol Firmware Training**: CAN and ESP32-S3 firmware lab in C<br>
   <a href="https://github.com/CalSol/Fa26-CalSol-Firmware-Training"><img vspace="10" alt="Firmware Training" src="https://img.shields.io/badge/Firmware_Training-View_Repo-black?style=for-the-badge&logo=github"></a>
