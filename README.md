@@ -32,11 +32,15 @@ Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalS
 
 ### AI, Robotics & Software
 - [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store<br>
-  [![Chrono on the App Store](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
-- [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner
-- [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds
-- [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations
-- [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app
+  [![Chrono](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
+- [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner<br>
+  [![ExtendAble](https://img.shields.io/badge/ExtendAble-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/nathanqiuUCSB/ExtendAble)
+- [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds<br>
+  [![Audio Classifier](https://img.shields.io/badge/Audio_Classifier-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier)
+- [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations<br>
+  [![ML Spam Detector](https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/ML-Spam-Detector-API)
+- [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app<br>
+  [![HydraTrack](https://img.shields.io/badge/HydraTrack-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/HydraTrack-App)
 
 ### Hardware & Firmware
 - [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent
