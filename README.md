@@ -12,17 +12,22 @@ In people's hands, I launched Chrono, a full-stack social fitness app on the App
 - Email: ahmedalhakem42@gmail.com
 - Portfolio Website: https://ahmeda-42.github.io
 - LinkedIn: https://www.linkedin.com/in/ahmedalhakem
-<!--
-**ahmeda-42/ahmeda-42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🛠️ Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Hardware & Firmware
+- [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent
+- [BLE Vehicle](https://github.com/ahmeda-42/BLE-Vehicle): Bluetooth Low Energy vehicle with Arduino firmware and CAD
+- [CalSol Electrical Onboarding](https://github.com/CalSol/CalSol-Electrical-Onboarding): hardware labs for new CalSol members
+- [CalSol Firmware Training](https://github.com/CalSol/Fa26-CalSol-Firmware-Training): CAN and ESP32-S3 firmware lab in C
+
+### AI, Robotics & Software
+- [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store
+- [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner
+- [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds
+- [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations
+- [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app
+
+### Earlier Work
+- [Tennis Team Website](https://github.com/ahmeda-42/Northgate-High-School-Boys-Tennis-Team-2023-Season-Website): Northgate High School, 2023 season
+- [Arcade](https://github.com/ahmeda-42/Arcade): my first personal CS project
