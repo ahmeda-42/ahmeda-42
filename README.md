@@ -19,30 +19,22 @@ Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalS
 
 ### AI, Robotics & Software
 - [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store<br>
-  <a href="https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528"><img vspace="6" alt="Chrono" src="https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple"></a>
+  <a href="https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528"><img vspace="10" alt="Chrono" src="https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple"></a>
 - [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner<br>
-  <a href="https://github.com/nathanqiuUCSB/ExtendAble"><img vspace="6" alt="ExtendAble" src="https://img.shields.io/badge/ExtendAble-View_Repo-black?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/nathanqiuUCSB/ExtendAble"><img vspace="10" alt="ExtendAble" src="https://img.shields.io/badge/ExtendAble-View_Repo-black?style=for-the-badge&logo=github"></a>
 - [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds<br>
-  <a href="https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier"><img vspace="6" alt="Audio Classifier" src="https://img.shields.io/badge/Audio_Classifier-View_Repo-black?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier"><img vspace="10" alt="Audio Classifier" src="https://img.shields.io/badge/Audio_Classifier-View_Repo-black?style=for-the-badge&logo=github"></a>
 - [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations<br>
-  <a href="https://github.com/ahmeda-42/ML-Spam-Detector-API"><img vspace="6" alt="ML Spam Detector" src="https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/ahmeda-42/ML-Spam-Detector-API"><img vspace="10" alt="ML Spam Detector" src="https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github"></a>
 - [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app<br>
-  <a href="https://github.com/ahmeda-42/HydraTrack-App"><img vspace="6" alt="HydraTrack" src="https://img.shields.io/badge/HydraTrack-View_Repo-black?style=for-the-badge&logo=github"></a>
-
-### AI, Robotics & Software
-- [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store<br>
-  [![Chrono](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
-- [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner<br>
-  [![ExtendAble](https://img.shields.io/badge/ExtendAble-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/nathanqiuUCSB/ExtendAble)
-- [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds<br>
-  [![Audio Classifier](https://img.shields.io/badge/Audio_Classifier-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier)
-- [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations<br>
-  [![ML Spam Detector](https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/ML-Spam-Detector-API)
-- [HydraTrack](https://github.com/ahmeda-42/HydraTrack-App): water intake tracking app<br>
-  [![HydraTrack](https://img.shields.io/badge/HydraTrack-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/HydraTrack-App)
+  <a href="https://github.com/ahmeda-42/HydraTrack-App"><img vspace="10" alt="HydraTrack" src="https://img.shields.io/badge/HydraTrack-View_Repo-black?style=for-the-badge&logo=github"></a>
 
 ### Hardware & Firmware
-- [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent
-- [BLE Vehicle](https://github.com/ahmeda-42/BLE-Vehicle): Bluetooth Low Energy vehicle with Arduino firmware and CAD
-- [CalSol Electrical Onboarding](https://github.com/CalSol/CalSol-Electrical-Onboarding): hardware labs for new CalSol members
-- [CalSol Firmware Training](https://github.com/CalSol/Fa26-CalSol-Firmware-Training): CAN and ESP32-S3 firmware lab in C
+- [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent<br>
+  <a href="https://github.com/ahmeda-42/FrameGuard"><img vspace="10" alt="FrameGuard" src="https://img.shields.io/badge/FrameGuard-View_Repo-black?style=for-the-badge&logo=github"></a>
+- [BLE Vehicle](https://github.com/ahmeda-42/BLE-Vehicle): Bluetooth Low Energy vehicle with Arduino firmware and CAD<br>
+  <a href="https://github.com/ahmeda-42/BLE-Vehicle"><img vspace="10" alt="BLE Vehicle" src="https://img.shields.io/badge/BLE_Vehicle-View_Repo-black?style=for-the-badge&logo=github"></a>
+- [CalSol Electrical Onboarding](https://github.com/CalSol/CalSol-Electrical-Onboarding): hardware labs for new CalSol members<br>
+  <a href="https://github.com/CalSol/CalSol-Electrical-Onboarding"><img vspace="10" alt="Electrical Onboarding" src="https://img.shields.io/badge/Electrical_Onboarding-View_Repo-black?style=for-the-badge&logo=github"></a>
+- [CalSol Firmware Training](https://github.com/CalSol/Fa26-CalSol-Firmware-Training): CAN and ESP32-S3 firmware lab in C<br>
+  <a href="https://github.com/CalSol/Fa26-CalSol-Firmware-Training"><img vspace="10" alt="Firmware Training" src="https://img.shields.io/badge/Firmware_Training-View_Repo-black?style=for-the-badge&logo=github"></a>
