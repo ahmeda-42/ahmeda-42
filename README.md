@@ -9,6 +9,11 @@ On silicon, I designed a 3-stage RISC-V ASIC core in SystemVerilog with data for
 In people's hands, I launched Chrono, a full-stack social fitness app on the App Store with 50+ users. I've also won a hackathon with a voice-controlled robot arm, TA'd ELENG 64 (Circuits & Devices), supported CS 61A, and interned in semiconductor R&D at Vision IV.
 
 ## 📫 Connect
+<a href="mailto:ahmedalhakem42@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ahmedalhakem42-black?style=for-the-badge&logo=gmail"></a>
+<a href="https://ahmeda-42.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Website-black?style=for-the-badge&logo=githubpages"></a>
+<a href="https://www.linkedin.com/in/ahmedalhakem"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-black?style=for-the-badge"></a>
+
+## 📫 Connect
 - Email: ahmedalhakem42@gmail.com
 - Portfolio Website: https://ahmeda-42.github.io
 - LinkedIn: https://www.linkedin.com/in/ahmedalhakem
