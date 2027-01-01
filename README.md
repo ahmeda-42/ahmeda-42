@@ -19,31 +19,24 @@ Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalS
 
 ### AI, Robotics & Software
 
-<a href="https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528"><img alt="Chrono" src="https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple"></a><br>
-Social fitness app on the App Store
-
-<a href="https://github.com/nathanqiuUCSB/ExtendAble"><img alt="ExtendAble" src="https://img.shields.io/badge/ExtendAble-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-AI robotic arm, SBHacks winner
-
-<a href="https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier"><img alt="Environmental Audio Classifier" src="https://img.shields.io/badge/Audio_Classifier-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-CNN for environmental sounds
-
-<a href="https://github.com/ahmeda-42/ML-Spam-Detector-API"><img alt="ML Spam Detector API" src="https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-SMS spam classification with explanations
-
-<a href="https://github.com/ahmeda-42/HydraTrack-App"><img alt="HydraTrack" src="https://img.shields.io/badge/HydraTrack-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-Water intake tracking app
+- <a href="https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528"><img alt="Chrono" src="https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple"></a><br>
+  Social fitness app on the App Store
+- <a href="https://github.com/nathanqiuUCSB/ExtendAble"><img alt="ExtendAble" src="https://img.shields.io/badge/ExtendAble-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  AI robotic arm, SBHacks winner
+- <a href="https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier"><img alt="Environmental Audio Classifier" src="https://img.shields.io/badge/Audio_Classifier-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  CNN for environmental sounds
+- <a href="https://github.com/ahmeda-42/ML-Spam-Detector-API"><img alt="ML Spam Detector API" src="https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  SMS spam classification with explanations
+- <a href="https://github.com/ahmeda-42/HydraTrack-App"><img alt="HydraTrack" src="https://img.shields.io/badge/HydraTrack-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  Water intake tracking app
 
 ### Hardware & Firmware
 
-<a href="https://github.com/ahmeda-42/FrameGuard"><img alt="FrameGuard" src="https://img.shields.io/badge/FrameGuard-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-PCB for a bike theft deterrent
-
-<a href="https://github.com/ahmeda-42/BLE-Vehicle"><img alt="BLE Vehicle" src="https://img.shields.io/badge/BLE_Vehicle-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-Bluetooth Low Energy vehicle with Arduino firmware and CAD
-
-<a href="https://github.com/CalSol/CalSol-Electrical-Onboarding"><img alt="CalSol Electrical Onboarding" src="https://img.shields.io/badge/CalSol_Electrical_Onboarding-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-Hardware labs for new CalSol members
-
-<a href="https://github.com/CalSol/Fa26-CalSol-Firmware-Training"><img alt="CalSol Firmware Training" src="https://img.shields.io/badge/CalSol_Firmware_Training-View_Repo-black?style=for-the-badge&logo=github"></a><br>
-CAN and ESP32-S3 firmware lab in C
+- <a href="https://github.com/ahmeda-42/FrameGuard"><img alt="FrameGuard" src="https://img.shields.io/badge/FrameGuard-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  PCB for a bike theft deterrent
+- <a href="https://github.com/ahmeda-42/BLE-Vehicle"><img alt="BLE Vehicle" src="https://img.shields.io/badge/BLE_Vehicle-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  Bluetooth Low Energy vehicle with Arduino firmware and CAD
+- <a href="https://github.com/CalSol/CalSol-Electrical-Onboarding"><img alt="CalSol Electrical Onboarding" src="https://img.shields.io/badge/CalSol_Electrical_Onboarding-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  Hardware labs for new CalSol members
+- <a href="https://github.com/CalSol/Fa26-CalSol-Firmware-Training"><img alt="CalSol Firmware Training" src="https://img.shields.io/badge/CalSol_Firmware_Training-View_Repo-black?style=for-the-badge&logo=github"></a><br>
+  CAN and ESP32-S3 firmware lab in C
