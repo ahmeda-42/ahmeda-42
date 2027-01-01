@@ -20,11 +20,11 @@ Some of my coolest work doesn't have public links (like my RISC-V ASIC CPU, CalS
 ### AI, Robotics & Software
 [Chrono](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528): social fitness app on the App Store
 
-- [![Chrono](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
+&nbsp; [![Chrono](https://img.shields.io/badge/Chrono-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/chrono-fitness-tracker/id6761152528)
 
 [ExtendAble](https://github.com/nathanqiuUCSB/ExtendAble): AI robotic arm, SBHacks winner
 
-- [![ML Spam Detector](https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/ML-Spam-Detector-API)
+&nbsp; [![ML Spam Detector](https://img.shields.io/badge/ML_Spam_Detector-View_Repo-black?style=for-the-badge&logo=github)](https://github.com/ahmeda-42/ML-Spam-Detector-API)
 
 - [Environmental Audio Classifier](https://github.com/ahmeda-42/Environmental-Audio-CNN-Classifier): CNN for environmental sounds
 - [ML Spam Detector API](https://github.com/ahmeda-42/ML-Spam-Detector-API): SMS spam classification with explanations
