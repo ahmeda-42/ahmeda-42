@@ -13,7 +13,9 @@ In people's hands, I launched Chrono, a full-stack social fitness app on the App
 - Portfolio Website: https://ahmeda-42.github.io
 - LinkedIn: https://www.linkedin.com/in/ahmedalhakem
 
-## 🛠️ Projects
+## 🛠️ Public Projects
+
+Some of my coolest work doesn't have public links, but you can read about it on my [portfolio website](https://ahmeda-42.github.io).
 
 ### Hardware & Firmware
 - [FrameGuard](https://github.com/ahmeda-42/FrameGuard): PCB for a bike theft deterrent
